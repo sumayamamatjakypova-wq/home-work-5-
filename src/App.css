@@ -1,0 +1,68 @@
+.labyrinth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #1a1a2e; 
+  color: #e2e8f0; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.game-card {
+  background: #16213e;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  border: 1px solid #0f3460;
+}
+
+.game-title {
+  font-size: 24px;
+  line-height: 1.4;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.game-btn {
+  background-color: #e94560; 
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.game-btn:hover {
+  background-color: #ff6b81;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(233, 69, 96, 0.4);
+}
+
+.game-btn:active {
+  transform: translateY(0);
+}
+
+.btn-gold {
+  background-color: #f5a623;
+}
+.btn-gold:hover {
+  background-color: #ffc107;
+  box-shadow: 0 6px 12px rgba(245, 166, 35, 0.4);
+}
